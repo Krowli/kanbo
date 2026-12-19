@@ -134,14 +134,14 @@
     }
   },
   "devDependencies": {
-    "@electric-sql/pglite": "^0.5.8",
+    "@electric-sql/pglite": "^0.6.3",
     "@types/better-sqlite3": "^9.6.0",
     "@types/cross-spawn": "^6.0.6",
     "@types/node": "^22.20.1",
     "@vitest/coverage-v8": "^5.0.2",
     "better-sqlite3": "^13.0.3",
     "drizzle-kit": "^0.31.10",
-    "jsdom": "^30.0.1",
+    "jsdom": "^31.3.0",
     "tsdown": "^0.23.0",
     "tsx": "^4.23.13",
     "typescript": "^7.0.2",
